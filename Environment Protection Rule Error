@@ -1,0 +1,14 @@
+Error 1 : When i was deploying a Static html content from the dev branch
+
+Branch "dev" is not allowed to deploy to github-pages due to environment protection rules. The deployment was rejected or didn't satisfy other protection rules.  
+
+*****SOLUTION**********
+Go to:
+
+Repo → Settings → Environments → github-pages
+
+Then:
+
+Find Deployment branches
+Change from:
+main → ✅ main + dev OR All branches
